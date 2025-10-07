@@ -121,7 +121,7 @@ Simply upload your files and ensure:
 
 ## 👨‍💻 Author
 
-**Krishnan**
+**Rakshanakrish**
 📧 Feel free to reach out for improvements or collaborations!
 
 ---
